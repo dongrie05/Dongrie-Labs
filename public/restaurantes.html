@@ -166,8 +166,9 @@
   .rx-flow { grid-template-columns: minmax(0, 1fr); }
   .rx-flow li, .rx-flow li + li { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--line); }
   .rx-photo { aspect-ratio: 4 / 5; }
-  .rx-after .rx-card { grid-template-columns: minmax(0, 1fr); }
-  .rx-after .rx-amt { grid-row: auto; }
+  .rx-after .rx-card { grid-template-columns: minmax(0, 1fr); grid-template-areas: "lab" "name" "amt" "per"; }
+  .rx-after .rx-amt { margin-top: 10px; }
+  .rx-after .per { justify-self: start; }
   .rx-end .btns { flex-direction: column; } .rx-end .btn { justify-content: center; }
   .rx-card.first .btn { width: 100%; justify-content: center; }
 }
