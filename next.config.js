@@ -25,7 +25,7 @@ const nextConfig = {
       // a página /websites saiu a 15 nov; a oferta vive no Diagnóstico Express
       { source: '/websites', destination: 'https://diagnostico.dongrielabs.com/', permanent: true },
       // cópias técnicas em .html apontam para o endereço limpo
-      { source: '/:page(condominios|contabilidade|apps|artigos|privacidade|termos|cookies|protecao-de-dados).html', destination: '/:page', permanent: true },
+      { source: '/:page(condominios|contabilidade|restaurantes|apps|artigos|privacidade|termos|cookies|protecao-de-dados).html', destination: '/:page', permanent: true },
       { source: '/artigos/:slug.html', destination: '/artigos/:slug', permanent: true },
     ];
   },
@@ -33,7 +33,7 @@ const nextConfig = {
     return {
       beforeFiles: [
         { source: '/', destination: '/home.html' },
-        { source: '/:page(condominios|contabilidade|apps|artigos|privacidade|termos|cookies|protecao-de-dados)', destination: '/:page.html' },
+        { source: '/:page(condominios|contabilidade|restaurantes|apps|artigos|privacidade|termos|cookies|protecao-de-dados)', destination: '/:page.html' },
         { source: '/artigos/:slug', destination: '/artigos/:slug.html' },
       ],
     };

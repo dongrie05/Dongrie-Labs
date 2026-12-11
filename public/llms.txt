@@ -12,6 +12,7 @@
 
 - [AI Layer para administração de condomínios](https://dongrielabs.com/condominios): ocorrências ligadas ao prédio e à fração, com histórico e próximo passo.
 - [AI Layer para gabinetes de contabilidade](https://dongrielabs.com/contabilidade): documentos em falta por cliente e por mês.
+- [Restaurantes na rede OpenTable](https://dongrielabs.com/restaurantes): pôr restaurantes onde os turistas e os assistentes de IA marcam mesa.
 - [Apps](https://dongrielabs.com/apps): desenvolvimento de apps para iPhone; 6 publicadas na App Store.
 - [Websites](https://diagnostico.dongrielabs.com/): visibilidade no Google e em ferramentas de IA (Diagnóstico Express, Auditoria Visível, implementação).
 - [Artigos](https://dongrielabs.com/artigos)
@@ -27,6 +28,17 @@ Uma camada de IA por cima do email, do WhatsApp, das chamadas e dos sistemas que
 - Contabilidade: a primeira tarefa são os documentos em falta. Por cliente e por mês: o que chegou, o que falta e o lembrete pronto a aprovar. Nada é submetido sem o contabilista.
 - Como começar: diagnóstico de 30 minutos para escolher o processo que mais tempo custa e o número a medir; piloto de 2 a 4 semanas a partir do email e de uma pasta partilhada, com preço fechado antes de começar; no fim, decisão com o antes e o depois.
 - Impacto: menos tempo à procura, menos trabalho repetido, mais clientes por pessoa com a mesma equipa.
+
+## Restaurantes
+
+Pomos restaurantes onde os turistas e os assistentes de IA marcam mesa. Só 168 restaurantes em Portugal estão na rede OpenTable, 56 em Lisboa, e é aí que assistentes de IA como o Muse marcam mesas aos turistas. Quem não está na rede, não aparece.
+
+- Essencial (249 € mais IVA, pagamento único): conta OpenTable criada e configurada; perfil em português com descrição, cozinha, preços e horários; mesas e regras de reserva; botão de reserva no Google e no Instagram; formação de 30 minutos à equipa; guia de uma página; reserva de teste.
+- Completo (399 € mais IVA, pagamento único): tudo do Essencial, mais perfil em português e inglês pensado para turistas; seleção e tratamento das melhores fotografias; botão de reserva também no site; menus e experiências especiais; 30 dias de acompanhamento com ajustes depois do arranque.
+- Primeiros 5 restaurantes: pacote Completo a 149 € mais IVA, pagamento único, em troca de caso de estudo e testemunho. Apoio opcional 49 € por mês mais IVA.
+- A subscrição mensal da plataforma é paga pelo restaurante diretamente à OpenTable. O preço da Dongrie Labs é a configuração completa. Sem comissão por cliente.
+- Para restaurantes em zonas turísticas de Lisboa, Porto e Algarve, com ticket médio acima de 30 € e boas avaliações no Google, ainda fora da rede.
+- Instagram: https://www.instagram.com/dongrielabs/
 
 ## Linea
 
