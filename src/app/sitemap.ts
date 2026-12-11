@@ -8,7 +8,7 @@ const HOME_UPDATED = '2026-11-25';
 const CONTENT_UPDATED = '2026-11-17';
 const LEGAL_UPDATED = '2026-11-25';
 
-const CONTENT = ['/condominios', '/contabilidade', '/apps', '/artigos'];
+const CONTENT = ['/condominios', '/contabilidade', '/restaurantes', '/apps', '/artigos'];
 const ARTICLES = ['/artigos/organizar-ocorrencias-condominio', '/artigos/ia-administracao-condominios', '/artigos/documentos-em-falta-contabilidade'];
 const LEGAL = ['/privacidade', '/termos', '/cookies', '/protecao-de-dados'];
 
