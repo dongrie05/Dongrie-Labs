@@ -61,7 +61,7 @@
 .rx-flow li::before { content: "0" counter(f); display: block; color: var(--accent); font-size: 13px; margin-bottom: 14px; }
 .rx-flow q { display: block; font-variation-settings: "wdth" 104; font-size: clamp(19px, 1.6vw, 22px); line-height: 1.3; letter-spacing: -.015em; quotes: "\201C" "\201D"; }
 .rx-flow p { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 30ch; }
-.rx-flow li:last-child q { color: var(--ink); }
+.rx-flow .st { display: block; font-weight: 500; font-variation-settings: "wdth" 104; font-size: clamp(19px, 1.6vw, 22px); line-height: 1.3; letter-spacing: -.015em; }
 .rx-out { margin-top: clamp(40px, 5vw, 64px); font-variation-settings: "wdth" 108; font-size: clamp(22px, 2.3vw, 30px); line-height: 1.2; letter-spacing: -.025em; max-width: 30ch; }
 .rx-out em { font-style: normal; color: var(--accent); }
 
@@ -84,7 +84,7 @@
 .rx-price-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: clamp(36px, 4vw, 56px); }
 .rx-price-head p { color: var(--muted); max-width: 28rem; }
 .rx-prices { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; }
-.rx-card { border-radius: 24px; padding: clamp(26px, 3vw, 40px); border: 1px solid var(--line); background: rgba(243, 244, 255, .03); }
+.rx-card { max-width: none; margin: 0; border-radius: 24px; padding: clamp(26px, 3vw, 40px); border: 1px solid var(--line); background: rgba(243, 244, 255, .03); }
 .rx-card.first { background: #082b8c; border-color: transparent; display: flex; flex-direction: column; }
 .rx-card .lab { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: rgba(243, 244, 255, .7); }
 .rx-card.first .lab { color: #fff; display: inline-flex; gap: 10px; align-items: center; }
@@ -97,10 +97,11 @@
 .rx-card.first .btns { margin-top: auto; padding-top: 32px; }
 .rx-card.first .btn { background: #fff; color: #082b8c; }
 .rx-after { display: grid; gap: 16px; grid-template-rows: auto auto; }
-.rx-after .rx-card { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 6px 20px; }
-.rx-after .rx-amt { margin: 0; font-size: clamp(48px, 5vw, 68px); grid-row: span 2; align-self: center; }
-.rx-after .name { font-variation-settings: "wdth" 108; font-weight: 600; font-size: 24px; letter-spacing: -.02em; }
-.rx-after .per { grid-column: 1; }
+.rx-after .rx-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "lab lab" "name amt" ". per"; align-items: end; gap: 4px 20px; }
+.rx-after .lab { grid-area: lab; margin-bottom: 18px; }
+.rx-after .rx-amt { grid-area: amt; margin: 0; font-size: clamp(48px, 5vw, 68px); }
+.rx-after .name { grid-area: name; font-variation-settings: "wdth" 108; font-weight: 600; font-size: clamp(26px, 2.4vw, 32px); letter-spacing: -.02em; line-height: 1; padding-bottom: 6px; }
+.rx-after .per { grid-area: per; justify-self: end; }
 .rx-extra { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin-top: 16px; padding: 22px clamp(26px, 3vw, 40px); border-radius: 24px; border: 1px solid var(--line); }
 .rx-extra b { font-weight: 600; font-size: 18px; }
 .rx-extra span { color: var(--muted); }
@@ -207,8 +208,8 @@
     </div>
     <ol class="rx-flow">
       <li class="rv"><q lang="en">A table for four tonight near Chiado.</q><p>O turista pede mesa ao assistente de IA, na língua dele.</p></li>
-      <li class="rv d1"><q>Procura na rede OpenTable.</q><p>O assistente só consegue marcar mesa nos restaurantes que lá estão.</p></li>
-      <li class="rv d2"><q>Mesa marcada.</q><p>A reserva fica feita num restaurante da rede. Os outros nem chegam a ser opção.</p></li>
+      <li class="rv d1"><b class="st">Procura na rede OpenTable.</b><p>O assistente só consegue marcar mesa nos restaurantes que lá estão.</p></li>
+      <li class="rv d2"><b class="st">Mesa marcada.</b><p>A reserva fica feita num restaurante da rede. Os outros nem chegam a ser opção.</p></li>
     </ol>
     <p class="rx-out rv">A pergunta não é se a tua comida é boa. É se o teu restaurante <em>está na lista</em>.</p>
   </div>
