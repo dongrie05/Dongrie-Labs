@@ -16,6 +16,9 @@
 - [Apps](https://dongrielabs.com/apps): desenvolvimento de apps para iPhone; 6 publicadas na App Store.
 - [Websites](https://diagnostico.dongrielabs.com/): visibilidade no Google e em ferramentas de IA (Diagnóstico Express, Auditoria Visível, implementação).
 - [Artigos](https://dongrielabs.com/artigos)
+  - [Urgências fora de horas no condomínio: como responder sem estar sempre de piquete](https://dongrielabs.com/artigos/urgencias-fora-de-horas-condominio)
+  - [IA para condomínios sem trocar de software de gestão](https://dongrielabs.com/artigos/ia-condominios-sem-trocar-software)
+  - [Como pedir e comparar orçamentos de obras no condomínio](https://dongrielabs.com/artigos/orcamentos-obras-condominio)
   - [Como organizar as ocorrências de um condomínio sem perder emails nem WhatsApps](https://dongrielabs.com/artigos/organizar-ocorrencias-condominio)
   - [IA na administração de condomínios: o que já dá para automatizar e o que não](https://dongrielabs.com/artigos/ia-administracao-condominios)
   - [Documentos em falta: como pedir aos clientes sem perder horas todos os meses](https://dongrielabs.com/artigos/documentos-em-falta-contabilidade)
