@@ -44,9 +44,10 @@ Pomos restaurantes onde os turistas e os assistentes de IA marcam mesa. Só 168 
 
 Assistente telefónico com inteligência artificial para clínicas e pequenas empresas em Portugal. Atende as chamadas quando a equipa não consegue, mesmo fora de horas, para que nenhum cliente fique sem resposta. Começou pelas clínicas, porque uma chamada perdida costuma ser uma marcação perdida.
 
-- Planos mensais: Starter 99 €/mês (400 minutos), Growth 199 €/mês (1000 minutos), Pro 499 €/mês (2500 minutos).
-- Primeiros clientes: 30% de desconto durante 12 meses.
-- Piloto de duas semanas com 29 € de caução, devolvidos se o cliente avançar.
+- Planos mensais: Starter 99 €/mês (400 minutos), Growth 249 €/mês (1000 minutos, 400 mensagens por WhatsApp ou SMS), Pro 499 €/mês (2500 minutos, 1000 mensagens por WhatsApp ou SMS).
+- Preço especial nos primeiros 3 meses: Starter 74 €, Growth 189 €, Pro 374 €.
+- Minuto extra: 0,30 € no Starter, 0,25 € no Growth e no Pro.
+- Período experimental de duas semanas, com caução de 29 €, 89 € ou 179 €, conforme o plano, devolvida se o cliente avançar.
 - Site: https://linea.dongrielabs.com/
 
 ## Diagnóstico Express
